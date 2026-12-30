@@ -1,0 +1,6 @@
+{
+  "name": "BioSense Lab",
+  "description": "Real-time phone sensor monitor for camera PPG heart rate, microphone breathing/sound, proximity, motion, live graphs, custom trigger responses, and Gemini AI sample analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
